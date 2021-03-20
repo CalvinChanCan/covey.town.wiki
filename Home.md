@@ -2,10 +2,14 @@ Welcome to the covey.town wiki!
 
 # **Week of 3/14**
 ## Frontend
-* Implemented basic chat functionality on the frontend.
+* Implemented basic chat functionality on the frontend. 
+  * Can send/receive messages to chat.
+  * Displays username and user's message
+  * When a user logs into the chat, a message is sent to alert other users that a new user has joined.
 
 ## Issues 
-- Solved: Constant state refresh
+- Solved: Sending/Receiving messages crashes the entire application.
+- Solved: Constant state refresh causes constant connections to chat. Resolved by adding a "login" button. Ideally logging into to chat would happen simultaneously on the TownSelection when clicking "connect". This may require some additional work to join both backends to use the same token to create a video instance and to join the chat room immediately. For now, this seems to work.
 - Solved: Input box does not clear after sending.
 - Solved: Messages disappearing when new message is added.
 - (High) Each room needs own instance of chat. 
@@ -14,7 +18,7 @@ Welcome to the covey.town wiki!
 
 ## Backend
 - (Low) Looking into merging Twilio Tutorial Backend into Covey.Town.
-  * Official tutorial handles new channel input key press/ making new channels. 
+  * Official tutorial handles new channel input keypress/ making new channels. 
 
 ## Moving Forward to next week.
 ### Long Term Goals:
