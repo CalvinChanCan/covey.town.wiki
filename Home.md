@@ -1,5 +1,5 @@
 Welcome to the covey.town wiki!
-# ** Issues **
+# **Issues**
 - (Med) If a user creates a new town, changes the town's friendly name, the chat channel friendly name does not update accordingly.
 - (Low) Adding New messages does not cause chat window to scroll down to the bottom. 
 - Partially Solved: Constant state refresh causes constant connections to chat. 
