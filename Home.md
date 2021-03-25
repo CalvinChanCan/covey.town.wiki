@@ -10,6 +10,7 @@ Welcome to the covey.town wiki!
 - Solved: Messages disappearing when new message is added.
 - Solved: (High) Each room needs own instance of chat. 
 - Solved: (High) Spacebar issue. Raised with Prof Bell. 
+- Pass username as identity to token, then when people send messages to that person, it sends it across towns but we want to limit it.
 
 
 # **Week of 3/21 to 3/27**
