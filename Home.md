@@ -1,36 +1,46 @@
 Welcome to the covey.town wiki!
 # **Issues**
 - (Med) If a user creates a new town, changes the town's friendly name, the chat channel friendly name does not update accordingly.
-- (Low) Adding New messages does not cause chat window to scroll down to the bottom. 
-- Partially Solved: Constant state refresh causes constant connections to chat. 
-  - Resolved by adding a "login" button. Ideally logging into to chat would happen simultaneously on the TownSelection when clicking "connect". This may require some additional work to join both backends to use the same token to create a video instance and to join the chat room immediately. For now, this seems to work.
+- (High) Partially Solved: Constant state refresh causes constant connections to chat. 
+  - Resolved by adding a "login" button. Ideally logging into to chat would happen simultaneously on the TownSelection when clicking "connect". 
+  - This may require some additional work to join both backends to use the same token to create a video instance and to join the chat room immediately. For now, this seems to work.
   - 3/25: Might have a working fix. Create the client in App.tsx and set up the listeners and pass down into ChannelWrapper.
+- (Med) Pass username as identity to token, then when people send messages to that person, it sends it across towns but we want to limit it.
+
 - Solved: Sending/Receiving messages crashes the entire application.
 - Solved: Input box does not clear after sending.
 - Solved: Messages disappearing when new message is added.
 - Solved: (High) Each room needs own instance of chat. 
 - Solved: (High) Spacebar issue. Raised with Prof Bell. 
-- Pass username as identity to token, then when people send messages to that person, it sends it across towns but we want to limit it.
+- Solved: Adding New messages does not cause chat window to scroll down to the bottom. 
 
 
 # **Week of 3/21 to 3/27**
-## Frontend
-- 
 
+## Summary of major issues
+- Twilio Chat REST API for backend stuff like creating channels  
+- Getting the Chat screen to load upon joining covey town.
+- Channels with username and ID  
+
+Put things in channel wrapper to backend. 
+- npm install twilio-chat 
+
+
+
+## Frontend
+- Private communication menu to private message nearby users.
+  - Players that share same name will get message across rooms
+  - Private messages do not close when nearby (could be a feature)
+  - Need button to close them but depends on token identity. Could use a delete button
+  - Both users must be logged into chat otherwise could cause a bug if not logged into chat. Can handle that by auto-login to chat which we are looking into. 
+  - Can delete start new chat button. 
+- Separate message methods and channel message into two files so that channel wrapper manages channel with the client. The ChatScreen manages its own messages. 
 
 ## Backend
 - Merged the starter backend with the covey town backend.  The starter backend only generates a chat token to be sent to the frontend.
 - Updated tests to also test for the chat token.
 - Deleted Twilio Starter backend from repository.
 
-## Moving Forward to next week.
-
-Frontend
-
-### Goals for next week
-
-
-## Todo:
 
 
 
