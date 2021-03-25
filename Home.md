@@ -1,20 +1,44 @@
 Welcome to the covey.town wiki!
+# ** Issues **
+- (Med) If a user creates a new town, changes the town's friendly name, the chat channel friendly name does not update accordingly.
+- (Low) Adding New messages does not cause chat window to scroll down to the bottom. 
+- Partially Solved: Constant state refresh causes constant connections to chat. 
+  - Resolved by adding a "login" button. Ideally logging into to chat would happen simultaneously on the TownSelection when clicking "connect". This may require some additional work to join both backends to use the same token to create a video instance and to join the chat room immediately. For now, this seems to work.
+  - 3/25: Might have a working fix. Create the client in App.tsx and set up the listeners and pass down into ChannelWrapper.
+- Solved: Sending/Receiving messages crashes the entire application.
+- Solved: Input box does not clear after sending.
+- Solved: Messages disappearing when new message is added.
+- Solved: (High) Each room needs own instance of chat. 
+- Solved: (High) Spacebar issue. Raised with Prof Bell. 
 
-# **Week of 3/14**
+
+# **Week of 3/21 to 3/27**
+## Frontend
+- 
+
+
+## Backend
+- Merged the starter backend with the covey town backend.  The starter backend only generates a chat token to be sent to the frontend.
+- Updated tests to also test for the chat token.
+- Deleted Twilio Starter backend from repository.
+
+## Moving Forward to next week.
+
+Frontend
+
+### Goals for next week
+
+
+## Todo:
+
+
+
+# **Week of 3/14 to 3/20**
 ## Frontend
 * Implemented basic chat functionality on the frontend. 
   * Can send/receive messages to chat.
   * Displays username and user's message
   * When a user logs into the chat, a message is sent to alert other users that a new user has joined.
-
-## Issues 
-- Solved: Sending/Receiving messages crashes the entire application.
-- Solved: Constant state refresh causes constant connections to chat. Resolved by adding a "login" button. Ideally logging into to chat would happen simultaneously on the TownSelection when clicking "connect". This may require some additional work to join both backends to use the same token to create a video instance and to join the chat room immediately. For now, this seems to work.
-- Solved: Input box does not clear after sending.
-- Solved: Messages disappearing when new message is added.
-- (High) Each room needs own instance of chat. 
-- (High) Spacebar issue. Raised with Prof Bell. 
-- (Low) Adding New messages does not cause chat window to scroll down to the bottom. 
 
 ## Backend
 - (Low) Looking into merging Twilio Tutorial Backend into Covey.Town.
