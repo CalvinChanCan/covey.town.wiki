@@ -6,3 +6,7 @@
 
 `git merge upstream/master`
 
+## Merging master into current branch
+`git pull origin master`
+
+
