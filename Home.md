@@ -1,9 +1,8 @@
 Welcome to the covey.town wiki!
 # **Issues**
 - (Med) If a user creates a new town, changes the town's friendly name, the chat channel friendly name does not update accordingly.
-- (High) Partially Solved: Constant state refresh causes constant connections to chat. 
+- (High) Need to find better way to logging into chat upon joining a covey town room. 
   - Resolved by adding a "login" button. Ideally logging into to chat would happen simultaneously on the TownSelection when clicking "connect". 
-  - This may require some additional work to join both backends to use the same token to create a video instance and to join the chat room immediately. For now, this seems to work.
   - 3/25: Might have a working fix. Create the client in App.tsx and set up the listeners and pass down into ChannelWrapper.
 - (Med) Pass username as identity to token, then when people send messages to that person, it sends it across towns but we want to limit it.
 
