@@ -13,6 +13,15 @@ Welcome to the covey.town wiki!
 - Solved: (High) Spacebar issue. Raised with Prof Bell. 
 - Solved: Adding New messages does not cause chat window to scroll down to the bottom. 
 
+# **Week of 3/27 to 4/27**
+- Documentation
+- Testing
+- Issues
+  - Leak: Just useEffect that not cleaned up on unmounting. Should be easy fix.
+  - UseEffect that handles login on main channel's callback method is getting called more than once. Want it called exactly once on joining. Might be due to dependencies to channel.
+  - Scrollbar issue. 
+  - Button and Button issue.
+  
 
 # **Week of 3/21 to 3/27**
 
