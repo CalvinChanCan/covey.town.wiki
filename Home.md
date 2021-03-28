@@ -21,6 +21,10 @@ Welcome to the covey.town wiki!
   - UseEffect that handles login on main channel's callback method is getting called more than once. Want it called exactly once on joining. Might be due to dependencies to channel.
   - Scrollbar issue. 
   - Button and Button issue.
+
+## Next Steps
+- Fix issues
+- Polish UI
   
 
 # **Week of 3/21 to 3/27**
