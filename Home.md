@@ -13,7 +13,7 @@ Welcome to the covey.town wiki!
 - Solved: (High) Spacebar issue. Raised with Prof Bell. 
 - Solved: Adding New messages does not cause chat window to scroll down to the bottom. 
 
-# **Week of 3/27 to 4/27**
+# **Week of 3/28 to 4/3**
 - Documentation
 - Testing
 - Issues
@@ -21,6 +21,15 @@ Welcome to the covey.town wiki!
   - UseEffect that handles login on main channel's callback method is getting called more than once. Want it called exactly once on joining. Might be due to dependencies to channel.
   - Scrollbar issue. 
   - Button and Button issue.
+
+- **Update on 4/1/2021**:
+  - Worked on creating tests for backend.
+  - Issue with getting the client to shutdown which causes issues on github actions to never complete.
+  - Other testing issues with testing creating private channels. Issue seems to come from race conditions? Twilio chat clients listeners on invite: one listener joins, then expects, other listener joins. Expect fails as a result of async run order.
+  - Next steps: 
+    - Documentations to figure out what other tests are needed. 
+
+
 
 ## Next Steps
 - Fix issues
